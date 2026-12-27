@@ -23,7 +23,7 @@ export default function DisplayAlbum({ albumId }) {
           <p className="mt-1 flex items-center gap-1.5 text-sm">
             <img
               className="inline-block w-5"
-              src="../../../assets/spotify_logo.svg"
+              src={`${import.meta.env.BASE_URL}assets/spotify_logo.svg`}
               alt=""
             />
             <b>Spotify</b> • 1,323,154 likes • <b>50 songs,</b> about 2 hr 30 min
